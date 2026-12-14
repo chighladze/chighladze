@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 392" width="1440" height="392" role="img" aria-labelledby="title desc">
+  <title id="title">Giorgi Tchigladze · Software Engineer</title>
+  <desc id="desc">Networking, telecom and automation. Tbilisi at dusk with the TV tower, old town and Bridge of Peace over the Mtkvari River.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2=".16" y2="1">
+      <stop stop-color="#081b38"/><stop offset=".35" stop-color="#144666"/><stop offset=".57" stop-color="#45758c"/>
+      <stop offset=".79" stop-color="#f5a475"/><stop offset="1" stop-color="#ed7246"/>
+    </linearGradient>
+    <linearGradient id="haze">
+      <stop stop-color="#071829"/><stop offset=".25" stop-color="#071829" stop-opacity=".99"/>
+      <stop offset=".42" stop-color="#071829" stop-opacity=".95"/><stop offset=".53" stop-color="#071829" stop-opacity=".74"/>
+      <stop offset=".68" stop-color="#071829" stop-opacity=".13"/><stop offset=".79" stop-color="#071829" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#1e6675"/><stop offset="1" stop-color="#071d34"/>
+    </linearGradient>
+    <linearGradient id="lights"><stop stop-color="#49ecdc"/><stop offset=".5" stop-color="#e4fff8"/><stop offset="1" stop-color="#3dd6cb"/></linearGradient>
+    <radialGradient id="sunset"><stop stop-color="#fbaf79" stop-opacity=".92"/><stop offset=".44" stop-color="#fd9c64" stop-opacity=".53"/><stop offset="1" stop-color="#ef815e" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow"><stop stop-color="#ffc385" stop-opacity=".94"/><stop offset=".39" stop-color="#fd9659" stop-opacity=".46"/><stop offset="1" stop-color="#f96e22" stop-opacity="0"/></radialGradient>
+    <radialGradient id="mist"><stop stop-color="#3ffce8" stop-opacity=".45"/><stop offset="1" stop-color="#3ffce8" stop-opacity="0"/></radialGradient>
+    <clipPath id="round"><rect width="1440" height="392" rx="20"/></clipPath>
+    <g id="star" fill="#b2feff"><circle r="1.55"/><path d="M0-6 1-1 5 0 1 1 0 6 -1 1 -5 0 -1-1Z"/></g>
+    <g id="beacon">
+      <circle r="16" fill="url(#mist)"/>
+      <circle r="5.5" fill="#1a435d" stroke="#83f3f5" stroke-width="1.4"/><circle r="2.55" fill="#aefff9"/>
+    </g>
+    <g id="house">
+      <rect y="3" width="36" height="39" fill="#162d47"/><path d="M24 2H36V42H24Z" fill="#0c253d"/>
+      <path d="M-3 4 10-6H24L39 4Z" fill="#a55342"/><path d="M-3 4 10-6H24L28 4Z" fill="#f39458"/>
+      <path d="M4 9h4v6H4zm8 0h4v6h-4zm8 0h3v6h-3zM5 25h3v5H5zm14 0h4v6h-4z" fill="#f1ad65"/>
+      <path d="M4 9h4v6H4zm15 16h4v6h-4Z" fill="#ffe4a3"/>
+      <path d="M-1 20H27M0 22H26M4 17v3m5-3v3m5-3v3m5-3v3m5-3v3" stroke="#de8c5e" stroke-width="1.4"/>
+      <path d="M29 11h3v6h-3z" fill="#477391"/>
+    </g>
+    <g id="block">
+      <rect x="0" y="1" width="30" height="48" fill="#0e2943"/><rect width="22" height="48" fill="#214860"/>
+      <path d="M-1 0H30M3 11H20M3 23H20M3 35H20" stroke="#538498" stroke-width="1.4"/>
+      <path d="M4 5h4v3H4zm10 0h4v3h-4zM4 17h4v3H4zm10 12h4v3h-4z" fill="#a1dbcf"/>
+      <path d="M4 5h4v3H4zm10 12h4v3h-4zM4 29h4v3H4z" fill="#ffca7c"/>
+    </g>
+    <g id="tree"><path d="M0 0Q-10-10-2-42L0-47 2-42Q10-10 0 0Z" fill="#082339"/></g>
+    <g id="quarter">
+      <use xlink:href="#block" x="14" y="-8"/><use xlink:href="#house" x="45"/><use xlink:href="#house" x="-7" y="9"/>
+      <use xlink:href="#tree" x="39" y="34"/><use xlink:href="#house" x="25" y="19"/><use xlink:href="#block" x="67" y="12"/>
+    </g>
+    <g id="spark">
+      <path d="M-7 0h14m-11 4h12m-9 5h4m-10 4H3m-4 5h8m-13 6H3m-5 8h4" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="2.2"/>
+    </g>
+    <g id="arch">
+      <path d="M0 0v-8a4 4 0 0 1 8 0v8M12 0v-8a4 4 0 0 1 8 0v8M24 0v-8a4 4 0 0 1 8 0v8" fill="#ffc27c"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1440" height="392" fill="url(#sky)"/>
+    <ellipse cx="1220" cy="234" rx="312" ry="205" fill="url(#sunset)"/>
+    <circle cx="1218" cy="166" r="113" fill="url(#glow)"/>
+    <circle cx="1218" cy="166" r="63" fill="#ffe0a2"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M1026 172h53m-36-7h91m-22 7h79m-31 5h35m44-20h91m-55-6h91m-81 14h39" stroke="#ffa885" stroke-width="3" opacity=".69"/>
+      <path d="M1125 126h48m-32 6h46m-130-3h53m202-25h51m-95 5h81" stroke="#ffc698" stroke-width="1.5" opacity=".5"/>
+    </g>
+    <g opacity=".77">
+      <use xlink:href="#star" x="1066" y="50"/><use xlink:href="#star" x="878" y="96"/><use xlink:href="#star" x="1382" y="141"/>
+      <path stroke="#ebffff" stroke-width="2" stroke-linecap="round" d="M678 115h0m35-53h0m58-25h0m50 38h0m58-49h0m34 30h0m104-32h0m16 83h0m-103 20h0m72 9h0m126-93h0m30 42h0m65-45h0m72 22h0m56-39h0m-3 61h0m63-20h0M815 121h0m-55 34h0m-23-36h0m89-94h0m-47 58h0m324-7h0m78-5h0m80 11h0m59 4h0m68-44h0m-312 66h0"/>
+    </g>
+
+    <!-- The foothills above the Mtkvari -->
+    <path fill="#aa6b68" d="M636 222 795 171 860 205 939 173 1025 218 1071 198 1106 194 1153 176 1207 189 1267 156 1318 179 1370 169 1450 156V329H636Z"/>
+    <path fill="#704f66" d="M611 224 696 183 767 195 812 194 915 220 1001 193 1046 212 1109 201 1165 223 1235 202 1268 184 1326 175 1440 203V322H611Z"/>
+    <path fill="#41465e" d="M655 191 763 151 831 185 896 192 1023 255 1054 243 1084 244 1140 226 1193 232 1242 200 1294 210 1366 193 1440 158V332H655Z"/>
+    <path fill="#173452" d="M570 195 726 207 807 175 855 173 926 156 961 155 981 163 997 166 1040 203 1111 231 1154 254 1227 263 1317 205 1440 166V340H570Z"/>
+    <path d="M710 226 848 183 917 179 968 176 1047 227 999 204 933 186 903 194 918 204 861 202Z" fill="#285570" opacity=".73"/>
+
+    <!-- Mtatsminda tower -->
+    <g transform="translate(953 29)">
+      <path d="M-26 131-7 58-3 42H3L8 63 28 133H16L0 72-15 132Z" fill="#0a243d"/>
+      <g stroke-width="2.5" fill="none"><path d="M-23 129-6 60M23 129 6 60M0 68v61" stroke="#acc8c8"/>
+        <path d="M-23 129-6 60M23 129 6 60M0 68v61" stroke="#ff8558" stroke-dasharray="10 10"/>
+        <path d="M-5 70 9 80-13 91 15 102-20 114 23 127M5 70-9 80 13 91-15 102 20 114-21 127" stroke="#78949e" stroke-width="1.4"/>
+        <path d="M0 0V53" stroke="#f1b887"/><path d="M0 0V53" stroke="#eb634c" stroke-dasharray="6 6"/>
+      </g>
+      <rect x="-4" y="29" width="8" height="34" fill="#15354f"/><path d="M-6 35H6M-6 40H6M-5 57H5" stroke="#f99e6e" stroke-width="3"/>
+      <path d="M-11 45H11L6 55H-7Z" fill="#09243e"/><path d="M-10 47h20M-9 51H9" stroke="#fff0ad" stroke-width="1.8"/>
+      <circle r="15" fill="url(#glow)"/><circle r="3" fill="#ffba7c"/>
+      <path d="M-8-6Q-12 0-8 6M8-6Q12 0 8 6M-14-10Q-21 0-14 10M14-10Q21 0 14 10" fill="none" stroke="#ffca7d" stroke-width="1.6" opacity=".8"/>
+    </g>
+    <g stroke="#8df4ee" stroke-width="1.65" fill="none">
+      <path opacity=".45" d="M599 217 722 152 809 51 953 77 1040 119 1147 34 1284 87 1397 39 1470 64"/>
+      <path opacity=".3" d="M646 45 722 152 953 77M809 51 842 171M1040 119 1213 65 1284 87 1288 135M1397 39 1343 179"/>
+    </g>
+    <use xlink:href="#beacon" x="722" y="152"/><use xlink:href="#beacon" x="809" y="51"/>
+    <use xlink:href="#beacon" x="1040" y="119"/><use xlink:href="#beacon" x="1147" y="34"/>
+    <use xlink:href="#beacon" x="1284" y="87"/><use xlink:href="#beacon" x="1397" y="39"/>
+
+    <!-- Old town -->
+    <g fill="#f9b770" opacity=".87">
+      <path d="M846 216h3v3h-3zm22-5h5v3h-5zm30-16h5v2h-5zm23 5h4v2h-4zm8-24h3v3h-3zm42 20h3v3h-3zm22 7h3v3h-3zm21 13h6v3h-6zm5 9h4v2h-4zm19-2h4v3h-4zm22 11h4v2h-4zm34 9h6v2h-6zm-14 3h4v3h-4zm-98-31h4v3h-4zm-34-7h3v3h-3zm-82 14h8v4h-8zm-19-8h4v3h-4z"/>
+    </g>
+    <path d="M1190 257 1265 221 1335 211 1409 155 1449 148V312H1190Z" fill="#102c48"/>
+    <g transform="translate(1371 158)">
+      <path fill="#102842" d="M-43 50V16h5v5h6v-5h5v5h6v-5h5v5h7V-5h4v5H2v-5h4v5h7v-5h5v23h12V3h5v5h7V3h5v5h7V3h5v12h7v-26h5v6h5v-6h5V4h12v47Z"/>
+      <path d="M-42 24h32v4h-32zM-7 4h23v3H-7zM32 11h26v3H32zM-4 10v8m11-8v8m31-1v6m9-6v6" stroke="#ffc18a" stroke-width="2" opacity=".85"/>
+    </g>
+    <g opacity=".82">
+      <use xlink:href="#quarter" transform="translate(812 225) scale(.77)"/>
+      <use xlink:href="#quarter" transform="translate(895 213) scale(.69)"/>
+      <use xlink:href="#quarter" transform="translate(961 230) scale(.73)"/>
+      <use xlink:href="#quarter" transform="translate(1037 249) scale(.67)"/>
+      <use xlink:href="#quarter" transform="translate(1111 255) scale(.56)"/>
+      <use xlink:href="#quarter" transform="translate(1162 246) scale(.63)"/>
+      <use xlink:href="#quarter" transform="translate(1330 220) scale(.72)"/>
+      <use xlink:href="#quarter" transform="translate(1393 203) scale(.78)"/>
+    </g>
+
+    <!-- A Georgian church overlooking the river -->
+    <g transform="translate(1278 218)">
+      <path d="M-46 42V8L-15-5V-39H15V-7L44 8V44Z" fill="#c37347"/>
+      <path d="M-18-39 0-74 18-39Z" fill="#18314a"/><path d="M-18-39 0-74 4-39Z" fill="#664455"/>
+      <path d="M-1-81V-71M-5-78H3" stroke="#22334c" stroke-width="2"/>
+      <path d="M-16-39H6V-4H-16Z" fill="#ffbc73"/><path d="M-18-38H18M-17-33H15" stroke="#53394a" stroke-width="2"/>
+      <g fill="#343449"><path d="M-11-12V-26Q-9-31-7-26V-12ZM-3-12V-26Q0-31 2-26V-12ZM6-12V-26Q8-31 10-26V-12Z"/></g>
+      <path d="M-54 10-40-9H31L51 10Z" fill="#182b46"/><path d="M-31 6 0-15 30 6V43H-31Z" fill="#f3a660"/>
+      <path d="M-34 6 0-17 34 6" stroke="#904657" stroke-width="5" fill="none"/>
+      <path d="M-7 32V11Q0 0 7 11V32ZM-24 30V16Q-20 9-16 16V30ZM16 30V16Q20 9 24 16V30Z" fill="#70424a"/>
+      <path d="M-2 24V13Q0 8 2 13V24ZM-21 24V17H-19V24ZM19 24V17H21V24Z" fill="#fff5ac"/>
+    </g>
+    <path fill="#0d233b" d="M550 216 837 237 953 260 1030 274 1216 269 1316 242 1440 238V350H520Z"/>
+    <use xlink:href="#quarter" x="776" y="250"/>
+    <use xlink:href="#quarter" x="871" y="254"/>
+    <use xlink:href="#quarter" x="965" y="269"/>
+    <use xlink:href="#quarter" x="1053" y="275"/>
+    <use xlink:href="#quarter" x="1151" y="272"/>
+    <use xlink:href="#quarter" x="1241" y="256"/>
+    <use xlink:href="#quarter" x="1331" y="241"/>
+    <use xlink:href="#house" x="1408" y="234"/>
+    <use xlink:href="#tree" x="1231" y="271"/><use xlink:href="#tree" x="1222" y="288"/>
+    <use xlink:href="#tree" x="1342" y="257"/><use xlink:href="#tree" x="1330" y="271"/>
+    <path d="M672 297H1440V341H672Z" fill="#082237"/>
+    <path d="M729 309H1440" stroke="#37647a" stroke-width="5"/>
+    <path d="M713 305H1450" stroke="#fec887" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 13"/>
+    <use xlink:href="#arch" x="1201" y="307"/><use xlink:href="#arch" x="1281" y="307"/><use xlink:href="#arch" x="1350" y="307"/>
+    <rect x="490" y="317" width="950" height="86" fill="url(#river)"/>
+    <g opacity=".48" stroke-width="2" stroke-linecap="round">
+      <path d="M687 345h21M1426 326h44M781 391h7M1343 377h33M1115 375h42M1235 332h43M1276 341h28M1325 335h24M859 351h6M892 345h24M854 327h32M815 337h40M1399 352h6M1298 386h9M1260 329h6M1373 380h24M1226 361h30M740 385h48" stroke="#4aa4b0"/>
+      <path d="M805 331h6M1315 328h32M1138 391h17M1263 359h43M693 383h19M715 361h44M836 363h38M1151 361h26M690 388h15M1181 372h7M1162 364h16M738 387h43M998 348h17M1391 351h15M1369 372h21M893 361h5M914 352h39M917 353h32" stroke="#5eabb6"/>
+      <path d="M876 344h11M1106 352h9M767 376h24M827 384h15M1370 386h20M804 386h22M858 332h37M1142 369h8M974 340h7M881 354h9M688 333h19M790 364h12M820 360h26M1114 355h16M1118 374h38M1262 377h32M1291 390h39M1085 322h47" stroke="#10283e"/>
+    </g>
+    <g opacity=".72">
+      <use xlink:href="#spark" transform="translate(930 320) scale(1.1)" color="#ffaf64"/>
+      <use xlink:href="#spark" transform="translate(974 337) scale(0.87)" color="#42eadd"/>
+      <use xlink:href="#spark" transform="translate(1043 324) scale(1.4)" color="#ffaf64"/>
+      <use xlink:href="#spark" transform="translate(1143 320) scale(1.7)" color="#42eadd"/>
+      <use xlink:href="#spark" transform="translate(1158 323) scale(1.1)" color="#42eadd"/>
+      <use xlink:href="#spark" transform="translate(1198 322) scale(0.81)" color="#ffaf64"/>
+      <use xlink:href="#spark" transform="translate(1216 321) scale(1.61)" color="#ffaf64"/>
+      <use xlink:href="#spark" transform="translate(1283 321) scale(0.72)" color="#ffaf64"/>
+      <use xlink:href="#spark" transform="translate(1301 326) scale(1.33)" color="#ffaf64"/>
+      <use xlink:href="#spark" transform="translate(1351 321) scale(1.1)" color="#ffaf64"/>
+      <use xlink:href="#spark" transform="translate(1370 320) scale(0.52)" color="#ffaf64"/>
+      <use xlink:href="#spark" transform="translate(890 326) scale(1.8)" color="#ffaf64"/>
+      <use xlink:href="#spark" transform="translate(1105 339) scale(0.88)" color="#42eadd"/>
+      <use xlink:href="#spark" transform="translate(1072 344) scale(1.24)" color="#42eadd"/>
+      <use xlink:href="#spark" transform="translate(1025 342) scale(1.38)" color="#42eadd"/>
+      <use xlink:href="#spark" transform="translate(872 345) scale(1.3)" color="#42eadd"/>
+      <use xlink:href="#spark" transform="translate(828 341) scale(0.82)" color="#42eadd"/>
+      <use xlink:href="#spark" transform="translate(795 320) scale(1.25)" color="#ffaf64"/>
+    </g>
+    <!-- Bridge of Peace -->
+    <path d="M755 324Q848 369 974 312Q1096 363 1194 324L1194 338Q1096 378 974 325Q840 380 755 338Z" fill="#051b2e"/>
+    <path d="M785 325Q906 366 970 314Q1074 363 1181 325" stroke="#45c5ce" stroke-width="2" fill="none"/>
+    <path d="M755 321H1205V331H755Z" fill="#0c2340"/>
+    <path d="M746 321H1205" stroke="url(#lights)" stroke-width="4"/>
+    <path d="M750 327h445" stroke="#ffd294" stroke-width="2" stroke-dasharray="5 6"/>
+    <path d="M745 322Q818 314 865 278Q970 222 1075 278Q1130 311 1195 322Q1128 321 1059 296Q970 264 881 296Q811 324 745 322Z" fill="#136174"/>
+    <path d="M745 329 754 320 762 326M762 326 771 315 780 322M780 322 788 309 797 318M797 318 806 301 814 312M814 312 823 293 832 307M832 307 840 286 849 302M849 302 858 278 866 297M866 297 875 271 883 293M883 293 892 265 901 289M901 289 909 260 918 286M918 286 927 256 935 284M935 284 944 254 953 282M953 282 961 252 970 282M970 282 979 252 987 282M987 282 996 254 1005 284M1005 284 1013 256 1022 286M1022 286 1031 260 1039 289M1039 289 1048 265 1057 293M1057 293 1065 271 1074 297M1074 297 1083 278 1091 302M1091 302 1100 286 1108 307M1108 307 1117 293 1126 312M1126 312 1134 301 1143 318M1143 318 1152 309 1160 322M1160 322 1169 315 1178 326M1178 326 1186 320 1195 329" fill="none" stroke="#62d5d0" stroke-width="1.7"/>
+    <path d="M745 322Q818 314 865 278Q970 222 1075 278Q1130 311 1195 322" fill="none" stroke="url(#lights)" stroke-width="4.3"/>
+    <path d="M745 324Q811 323 881 296Q970 264 1059 296Q1128 321 1195 324" fill="none" stroke="#a8fff3" stroke-width="3.3"/>
+    <path d="M747 324Q824 306 876 304M882 301V321M901 292V321M920 289V321M940 285V321M961 283V321M980 283V321M1000 285V321M1020 289V321M1039 292V321M1058 301V321M1066 305Q1139 313 1194 324" stroke="#51a9b8" fill="none" stroke-width="1.8"/>
+    <path d="M740 326 812 320 881 336 812 353H740ZM1440 278Q1351 290 1320 330L1241 360 1131 392H1440Z" fill="#05182c"/>
+    <path d="M1440 281Q1355 292 1321 334L1245 363" stroke="#286071" fill="none" stroke-width="2.4"/>
+    <g transform="translate(1417 316) scale(1.8)"><use xlink:href="#tree" x="-27" y="5"/><use xlink:href="#tree"/><use xlink:href="#tree" x="-5" y="14"/><use xlink:href="#tree" x="-19" y="20"/></g>
+
+    <rect width="1440" height="392" fill="url(#haze)"/>
+    <g font-family="'Segoe UI',Arial,sans-serif">
+      <g transform="translate(67 98)" stroke="#60ebd7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M1-11 13 0 1 11M19 10h15"/>
+      </g>
+      <text x="121" y="108" font-size="29" font-weight="600" letter-spacing="4" fill="#7dead8">SOFTWARE ENGINEER</text>
+      <text x="62" y="217" font-weight="700" font-size="80" letter-spacing="-2.5" fill="#f5f8ff">Giorgi Tchigladze</text>
+      <text x="68" y="295" font-size="35" fill="#c7d6e7">Networking<tspan dx="20" fill="#5ee4d3">·</tspan><tspan dx="20">Telecom</tspan><tspan dx="20" fill="#5ee4d3">·</tspan><tspan dx="20">Automation</tspan></text>
+    </g>
+  </g>
+</svg>
